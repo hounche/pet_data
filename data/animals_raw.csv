@@ -1,0 +1,51 @@
+id_animal,nom,espece,race,sexe,date_naissance,proprietaire_id,proprietaire_nom,code_postal,date_enregistrement
+1001,Rex,Chien,Labrador,M,2016-05-14,301,Martin,75001,2022-05-01
+1002,Bella,chien,Golden Retriever,f,2018-13-07,302,Durand,7501,2022-05-03
+1003,Rex,Chien,Labrador,M,2016-05-14,301,Martin,75001,2022-05-01
+1004,,Chat,Siamois,M,,303,Leclerc,69000,2021-02-12
+1005,Milou,Furet,,M,2019-06-10,304,Dubois,13000,2022-09-07
+1006,Bella,CHIEN,Golden,F,2018-07-13,302,Durand,75001,2022-05-03
+1007,Rocky,chien,Bulldog,M,2015-08-19,305,Moreau,750XX,2022-07-21
+1008,Luna,Chien,Labrador,X,2017-11-23,306,Durant,33000,2022-06-11
+1009,Minette,Chat,Gouttière,F,2019-02-30,307,Petit,31000,2022-03-15
+1010,Prince,Chin,Carlin,M,2014-01-09,308,Robert,75009,2022-04-01
+1011,Caramel,Chat,Persan,M,2018-04-10,309,Martinez,750,2022-05-09
+1012,Charlie,Chien,Beagle,M,2020-09-09,310,Bernard,59000,2022-09-10
+1013,Nala,chat,Européen,F,2017-12-12,311,Leroy,92000,2022-02-20
+1014,MAX,chien,Berger Allemand,M,2016-06-06,312,Roux,75015,2022-07-30
+1015,Filou,Furet,Furet standard,M,2021-01-01,313,David,3300,2022-08-01
+1016,Shadow,Chien,Husky,M,2015-05-05,314,Fontaine,44000,2022-01-15
+1017,Lola,Chien,Bichon,F,2019-03-14,315,Chevalier,44000,2022-03-17
+1018,Pacha,Chien,Bouledogue Français,M,2018-08-08,316,Lopez,13090,2022-02-02
+1019,Garfield,Chat,Maine Coon,M,2013-11-11,317,Faure,75016,2022-06-06
+1020,Titus,Chien,Lévrier,M,2012-10-10,318,Garnier,ABCDE,2022-05-05
+1021,Bounty,Chien,Cocker,F,2019-05-03,319,Blanc,21000,2022-07-01
+1022,Lucky,Chien,Labrador,M,2017-07-07,320,Guerin,750014,2022-09-09
+1023,Noisette,chat,Chartreux,F,2020-02-02,321,Muller,75002,2022-10-01
+1024,,chien,Caniche,F,2018-04-04,322,Henry,7500,2022-11-11
+1025,Rex,Chien,Labrador,M,2016-05-14,301,Martin,75001,2022-05-01
+1026,Choupette,Chat,Sphynx,F,2019-09-09,323,Robin,29200,2022-03-03
+1027,Nino,Chien,Shiba,M,2020-10-10,324,Boyer,13008,2022-08-08
+1028,Mia,Chien,Golden,F,2018-07-13,302,Durand,75001,2022-05-03
+1029,Tigrou,Chat,Gouttière,M,2017-03-03,325,Morel,59000,2022-01-01
+1030,Bella,chien,Greyhound,F,2018-07-13,302,Durand,75A01,2022-05-03
+1031,Oscar,Chien,Labrador,M,2016-06-06,326,Gerard,69008,2022-02-14
+1032,Princesse,Chat,Persan,F,2021-05-05,,Durieux,31000,2022-02-28
+1033,Lucky,chien,Labrador,M,2017-07-07,320,Guerin,75001,2022-09-09
+1034,Chanel,Chien,Caniche,F,2020-12-12,327,Collin,94000,2022-05-22
+1035,Milou,Furet,,M,2019-06-10,304,Dubois,13000,2022-09-07
+1036,Brownie,Chien,Colley,F,2016-04-04,328,Perrot,14000,2022-06-16
+1037,Grisou,Chat,Gouttière,M,2015-09-09,329,Adam,17000,2022-02-04
+1038,Pepper,Chien,Border Collie,F,2018-08-08,330,Rey,64000,2022-07-07
+1039,Bella,chien,Golden Retriever,F,2018-07-13,302,Durand,75001,2022-05-03
+1040,Kira,Chien,Malinois,F,2019-11-11,331,Meunier,35000,2022-03-30
+1041,Tom,Chat,Siamois,M,2017-10-10,332,Picard,7501B,2021-12-12
+1042,Chipie,Chat,Gouttière,F,2016-01-01,333,Marchand,08000,2022-04-04
+1043,Spike,Chien,Staff,M,2015-02-02,334,Andre,13000,2022-05-05
+1044,No Name,licorne,,M,2014-04-04,335,Barbier,75020,2022-01-10
+1045,Blacky,Chien,Labrador,M,2016-06-06,336,Arnaud,69000,2022-03-03
+1046,Snow,Chat,Persan,F,2018-02-02,337,Renard,75000,2022-01-15
+1047,Rex,Chien,Labrador,M,2016-05-14,301,Martin,75001,2022-05-01
+1048,Molly,Chat,Gouttière,F,2020-03-03,338,Martel,44000,2022-02-02
+1049,Loulou,Chien,Bichon,M,2019-09-09,339,Da Silva,44300,2022-06-06
+1050,Bella,Chien,Golden,F,2018-07-13,302,Durand,75001,2022-05-03
